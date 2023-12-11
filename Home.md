@@ -2,7 +2,7 @@ Welcome to the BlockQueue Wiki!
 
 ## How to Install
 
-- Go to the Release Page https://github.com/yudhasubki/blockqueue/releases/tag/v0.0.1-beta.
+- Go to the Release Page https://github.com/yudhasubki/blockqueue/releases
 - Choose the OS Linux or macOS and Architecture: arm, arm64, and amd64
 - Extract and go to the directory 
 - Create yaml file by copying the yaml.example
@@ -11,7 +11,7 @@ cp config.yaml.example config.yaml
 ```
 - Create your own SQLite3: 
 ```
-sqlite3 databasename
+sqlite3 database-name
 ```
 - Setup the configuration file
 ```

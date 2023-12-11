@@ -1,5 +1,3 @@
-Welcome to the BlockQueue Wiki!
-
 ## How to Install
 
 - Go to the Release Page https://github.com/yudhasubki/blockqueue/releases
